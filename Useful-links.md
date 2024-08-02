@@ -9,4 +9,6 @@ http://localhost:8089 - Adminer
 
 http://localhost:8088 - MongoExpress
 
-http://localhost:<SERVICE_PORT>/actuator/refresh - odświeżenie propertiesów
+POST http://localhost:<CONFIG_SERVICE_PORT>/actuator/refresh - odświeżenie propertiesów
+
+http://localhost:<CONFIG_SERVICE_PORT>/<MICROSERVICE_NAME>/<PROFILE> - podgląd propertiesów
