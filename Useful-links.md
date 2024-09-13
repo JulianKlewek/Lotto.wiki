@@ -9,6 +9,9 @@
 `http://localhost:8089` - Adminer
 
 `http://localhost:8088` - MongoExpress
+
+`http://localhost:15672` - Rabbit Admin
+
 ***
 
 POST `http://localhost:<SERVICE_PORT>/actuator/refresh` - odświeżenie propertiesów
