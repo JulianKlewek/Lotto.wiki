@@ -1,0 +1,1 @@
+docker run --entrypoint "" -v /var/run/docker.sock.raw:/var/run/docker.sock {NAZWA_KONTENERA} mvn verify -Dskip.ut=true - lokalnie uruchamia testy integracyjne na danym kontenerze
